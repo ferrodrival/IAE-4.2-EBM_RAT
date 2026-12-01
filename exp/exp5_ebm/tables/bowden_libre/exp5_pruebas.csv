@@ -1,0 +1,10 @@
+prueba,media_aprendida,media_fija,mediana_dif,A12,W,p,sostiene,rho,ic_lo,ic_hi,media_X,media_Y,p_holm
+"H7: ln p(solución) aprendida > fija (Bowden, por ítem)",-4.4649793041520125,-1.5662264702269222,-1.4589780924756577,0.3402777777777778,1693.0,2.008222446939882e-12,False,,,,,,
+"H8: rho(p_aprendida(solución), % humano a 7s)",,,,,,,True,0.4142139783229698,0.2657553576938591,0.5548422856266654,,,
+"(referencia) rho(p_fija(solución), % humano a 7s)",,,,,,,,0.4201593640585227,0.28091575916408973,0.5477089623993653,,,
+"H8: rho(p_aprendida(solución), % humano a 15s)",,,,,,,True,0.45019756724203364,0.30009910070515855,0.5771838107387748,,,
+"(referencia) rho(p_fija(solución), % humano a 15s)",,,,,,,,0.4629374336479673,0.33093923284111476,0.5827996679062066,,,
+H9 (aprendida): sondeos EFE-DP b=1 > Bellman (T),,,,1.0,0.0,3.365648787003661e-27,True,,,,10.0,1.4513888888888888,6.731297574007322e-27
+H9 (aprendida): sondeos EFE-h1 b=1 > Bellman (T),,,,1.0,0.0,3.365648787003661e-27,True,,,,9.995138888888889,1.4513888888888888,6.731297574007322e-27
+H9 (fija): sondeos EFE-DP b=1 > Bellman (T),,,,0.954861111111111,0.0,3.548724267604406e-24,True,,,,10.0,2.888888888888889,7.097448535208811e-24
+H9 (fija): sondeos EFE-h1 b=1 > Bellman (T),,,,0.954861111111111,0.0,3.548724267604406e-24,True,,,,10.0,2.888888888888889,7.097448535208811e-24

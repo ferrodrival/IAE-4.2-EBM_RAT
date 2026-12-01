@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+exp/runOne/
+datos/SWOW-EN18/
+datos/SWOW-RP22/
+datos/bowden2003_items_RAT.csv
+__marimo__/
+datos/items_*.csv
